@@ -1,16 +1,29 @@
-## Hi there 👋
+# About This Portfolio
 
-<!--
-**Azuriye/Azuriye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring detection engineer / blue teamer, focused on building infrastructure and writing up how I'd catch an attacker moving through it.
 
-Here are some ideas to get you started:
+Computer Science candidate at Heriot-Watt University · Red Hat Certified System Administrator (RHCSA).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛡️ Featured Technical Labs
+
+### [Windows RDP Brute-Force Detection Pipeline](https://github.com/Azuriye/windows-rdp-bruteforce-detection)
+* **The Problem:** Detecting remote adversary lateral movement and initial access attempts targeting open RDP interfaces before compromise occurs.
+* **What I Built:** An enterprise-grade Wazuh SIEM threat monitoring core hosted inside a nested Ubuntu 24.04 Linux Container (LXC) on a Proxmox VE hypervisor cluster.
+* **The Telemetry:** Configured host-level Windows Audit Policies to stream real-time events to the SIEM core, parsing telemetry to capture explicit Windows Event ID 4625 authentication failures and interactive Logon Type 10 forensic parameters.
+
+---
+
+## 🧾 Verified Credentials
+
+* ✅ **Red Hat Certified System Administrator (RHCSA)** | Verification ID: 230-221-127
+* ✅ **Fortinet NSE 3 Certified in Cybersecurity**
+* ✅ **Cisco Networking Academy – Ethical Hacker**
+* ✅ **Deputy Principal's Award (3.75/4.0 GPA)** | Heriot-Watt University
+
+---
+
+## 🌐 Connect With Me
+
+* **Email:** [azuriye.jp@gmail.com](mailto:azuriye.jp@gmail.com)
